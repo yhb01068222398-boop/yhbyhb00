@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+bin/
+lib/
+lib64/
+Include/
+Scripts/
+pyvenv.cfg
+pip-selfcheck.json
+.vscode/
+.idea/
+*.html
+*.pdf
+!telegram api 활용방법.txt
+!웹 크롤링_학교식단_강의자료.pdf
